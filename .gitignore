@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+style-aura/node_modules/
+
+# Environment Variables (KEEP SECRET - never push this!)
+.env
+backend/.env
+frontend/.env
+*.env
+
+# Expo
+frontend/.expo/
+frontend/dist/
+frontend/web-build/
+
+# Build outputs
+build/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+
+# Uploads folder (user uploaded files)
+backend/uploads/*
+!backend/uploads/.gitkeep
